@@ -1,0 +1,501 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="theme-color" content="#FFFFFF" />
+    <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+    <title>Vive Las Cabezas · Propuesta</title>
+  </head>
+  <body>
+    <svg class="sprite" aria-hidden="true" focusable="false">
+      <defs>
+        <clipPath id="toldo-forma"><path d="M6 20V12.5Q6 11 7.5 11h33q1.5 0 1.5 1.5V20a3 3 0 0 1-6 0a3 3 0 0 1-6 0a3 3 0 0 1-6 0a3 3 0 0 1-6 0a3 3 0 0 1-6 0a3 3 0 0 1-6 0z"/></clipPath>
+        <!-- Comunidad y memoria: dos vecinos juntos y un corazón -->
+        <symbol id="ic-comunidad" viewBox="0 0 48 48">
+          <circle cx="31.5" cy="20" r="6" fill="#D4A23C"/>
+          <path d="M20.5 41a11 11 0 0 1 22 0z" fill="#D4A23C"/>
+          <circle cx="16.5" cy="20" r="6.3" fill="#0B6E3A" stroke="#fff" stroke-width="2"/>
+          <path d="M5 41.2a11.5 11.5 0 0 1 23 0z" fill="#0B6E3A" stroke="#fff" stroke-width="2" stroke-linejoin="round"/>
+          <path d="M24 8.6c-1.3-2.6-5.3-2-5.3 1 0 2.4 3.3 4.4 5.3 5.8 2-1.4 5.3-3.4 5.3-5.8 0-3-4-3.6-5.3-1z" fill="#A8322A" stroke="#fff" stroke-width="1.6" stroke-linejoin="round"/>
+        </symbol>
+        <!-- Turismo: un mapa plegado con el recorrido y la chincheta -->
+        <symbol id="ic-turismo" viewBox="0 0 48 48">
+          <path d="M5 14.5l12-4.5 14 4.5 12-4.5v25.5l-12 4.5-14-4.5-12 4.5z" fill="#FFFDF4" stroke="#A87C1E" stroke-width="2" stroke-linejoin="round"/>
+          <path d="M17 10v25.5M31 14.5V40" stroke="#E9CD8A" stroke-width="1.6"/>
+          <path d="M9.5 34c3.5-1.5 4.5-6 9-6.5s5 3.5 9 1.5" fill="none" stroke="#0B6E3A" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="0.1 4.2"/>
+          <path d="M33 31.5s-7.2-6.6-7.2-11.6a7.2 7.2 0 0 1 14.4 0c0 5-7.2 11.6-7.2 11.6z" fill="#A8322A" stroke="#fff" stroke-width="1.8" stroke-linejoin="round"/>
+          <circle cx="33" cy="19.8" r="2.7" fill="#fff"/>
+          <ellipse cx="33" cy="33.5" rx="3.6" ry="1.1" fill="#A87C1E" opacity=".35"/>
+        </symbol>
+        <!-- Comercio local: una tienda con su toldo -->
+        <symbol id="ic-comercio" viewBox="0 0 48 48">
+          <rect x="9" y="17" width="30" height="24" rx="2.5" fill="#fff" stroke="#064424" stroke-width="2"/>
+          <rect x="13" y="26" width="11" height="8" rx="1.5" fill="#E1F0E6" stroke="#064424" stroke-width="1.6"/>
+          <path d="M28 41V28.5q0-1.5 1.5-1.5h3q1.5 0 1.5 1.5V41" fill="#D4A23C" stroke="#064424" stroke-width="1.6" stroke-linejoin="round"/>
+          <circle cx="32.3" cy="34.5" r=".9" fill="#064424"/>
+          <path d="M6 20V12.5Q6 11 7.5 11h33q1.5 0 1.5 1.5V20a3 3 0 0 1-6 0a3 3 0 0 1-6 0a3 3 0 0 1-6 0a3 3 0 0 1-6 0a3 3 0 0 1-6 0a3 3 0 0 1-6 0z" fill="#fff"/>
+          <g clip-path="url(#toldo-forma)" fill="#0B6E3A"><rect x="6" y="8" width="6" height="18"/><rect x="18" y="8" width="6" height="18"/><rect x="30" y="8" width="6" height="18"/></g>
+          <path d="M6 20V12.5Q6 11 7.5 11h33q1.5 0 1.5 1.5V20a3 3 0 0 1-6 0a3 3 0 0 1-6 0a3 3 0 0 1-6 0a3 3 0 0 1-6 0a3 3 0 0 1-6 0a3 3 0 0 1-6 0z" fill="none" stroke="#064424" stroke-width="2" stroke-linejoin="round"/>
+          <path d="M5 41h38" stroke="#064424" stroke-width="2" stroke-linecap="round"/>
+        </symbol>
+        <!-- Contrato: un documento con su sello -->
+        <symbol id="ic-contrato" viewBox="0 0 48 48">
+          <path d="M11 6.5h19l8 8V40a1.5 1.5 0 0 1-1.5 1.5h-25A1.5 1.5 0 0 1 10 40V8a1.5 1.5 0 0 1 1-1.5z" fill="#fff" stroke="#064424" stroke-width="2" stroke-linejoin="round"/>
+          <path d="M30 6.5V13a1.5 1.5 0 0 0 1.5 1.5H38" fill="#E1F0E6" stroke="#064424" stroke-width="2" stroke-linejoin="round"/>
+          <path d="M15.5 17h10M15.5 22h16M15.5 27h12" stroke="#0B6E3A" stroke-width="2" stroke-linecap="round"/>
+          <path d="M28 36l-2 7 4-2 4 2-2-7" fill="#A8322A" stroke="#fff" stroke-width="1.2" stroke-linejoin="round"/>
+          <circle cx="30" cy="33" r="5.5" fill="#D4A23C" stroke="#fff" stroke-width="1.8"/>
+          <path d="M27.6 33l1.6 1.6 3.2-3.2" fill="none" stroke="#fff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+        </symbol>
+        <!-- Los papelitos de «Hoy» -->
+        <symbol id="ic-cartel" viewBox="0 0 48 48">
+          <g transform="rotate(-4 24 26)">
+            <rect x="10" y="11" width="28" height="31" rx="2" fill="#FFF6DA" stroke="#064424" stroke-width="2"/>
+            <rect x="14" y="17" width="20" height="6" rx="1" fill="#0B6E3A"/>
+            <path d="M14 29h20M14 34h13" stroke="#A87C1E" stroke-width="2" stroke-linecap="round"/>
+          </g>
+          <circle cx="24" cy="10.5" r="4.2" fill="#A8322A" stroke="#fff" stroke-width="1.6"/>
+          <circle cx="22.7" cy="9.2" r="1.1" fill="#fff" opacity=".6"/>
+        </symbol>
+        <symbol id="ic-mensajes" viewBox="0 0 48 48">
+          <path d="M8 8h21a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4H16l-6 5v-5H8a4 4 0 0 1-4-4V12a4 4 0 0 1 4-4z" fill="#0B6E3A"/>
+          <circle cx="12.5" cy="17" r="1.9" fill="#fff"/><circle cx="18.5" cy="17" r="1.9" fill="#fff"/><circle cx="24.5" cy="17" r="1.9" fill="#fff"/>
+          <path d="M20 21h20a4 4 0 0 1 4 4v9a4 4 0 0 1-4 4h-2v5l-6-5H20a4 4 0 0 1-4-4v-9a4 4 0 0 1 4-4z" fill="#fff" stroke="#064424" stroke-width="2" stroke-linejoin="round"/>
+          <path d="M21.5 28h15M21.5 32.5h9" stroke="#D4A23C" stroke-width="2.2" stroke-linecap="round"/>
+        </symbol>
+        <symbol id="ic-paginas" viewBox="0 0 48 48">
+          <rect x="12.5" y="4.5" width="23" height="39" rx="4.5" fill="#fff" stroke="#064424" stroke-width="2"/>
+          <path d="M21 8.8h6M21 39.3h6" stroke="#064424" stroke-width="1.6" stroke-linecap="round"/>
+          <rect x="16.5" y="13" width="6.5" height="6.5" rx="1.6" fill="#0B6E3A"/><rect x="25" y="13" width="6.5" height="6.5" rx="1.6" fill="#D4A23C"/>
+          <rect x="16.5" y="21.5" width="6.5" height="6.5" rx="1.6" fill="#A8322A"/><rect x="25" y="21.5" width="6.5" height="6.5" rx="1.6" fill="#E1F0E6" stroke="#0B6E3A" stroke-width="1.2"/>
+          <rect x="16.5" y="30" width="6.5" height="6.5" rx="1.6" fill="#E9CD8A"/><rect x="25" y="30" width="6.5" height="6.5" rx="1.6" fill="#0B6E3A"/>
+        </symbol>
+        <symbol id="ic-fotos" viewBox="0 0 48 48">
+          <rect x="13" y="7" width="27" height="31" rx="1.5" fill="#F3E3BE" stroke="#A87C1E" stroke-width="1.6" transform="rotate(9 26 22)"/>
+          <g transform="rotate(-6 22 26)">
+            <rect x="8" y="10" width="27" height="32" rx="1.5" fill="#fff" stroke="#064424" stroke-width="2"/>
+            <rect x="11.5" y="13.5" width="20" height="18" fill="#E9CD8A"/>
+            <circle cx="26.5" cy="18.5" r="2.4" fill="#FFF6DA"/>
+            <path d="M11.5 31.5l6.5-7.5 4.5 4.5 3-3 6 6z" fill="#A87C1E"/>
+            <path d="M14 37h11" stroke="#A87C1E" stroke-width="1.6" stroke-linecap="round"/>
+          </g>
+        </symbol>
+        <symbol id="ic-casete" viewBox="0 0 48 48">
+          <rect x="4.5" y="11" width="39" height="27" rx="3.5" fill="#D4A23C" stroke="#064424" stroke-width="2"/>
+          <rect x="8.5" y="14.5" width="31" height="13" rx="1.8" fill="#FFF6DA"/>
+          <path d="M11 17.5h8" stroke="#A8322A" stroke-width="1.6" stroke-linecap="round"/>
+          <rect x="14" y="19.5" width="20" height="6.5" rx="3.25" fill="#064424"/>
+          <circle cx="18" cy="22.75" r="2.2" fill="#fff"/><circle cx="30" cy="22.75" r="2.2" fill="#fff"/>
+          <path d="M12.5 38l2.6-5.5h17.8l2.6 5.5" fill="#A87C1E" stroke="#064424" stroke-width="1.6" stroke-linejoin="round"/>
+          <circle cx="8" cy="34.5" r="1" fill="#064424"/><circle cx="40" cy="34.5" r="1" fill="#064424"/>
+        </symbol>
+        <symbol id="ic-cruce" viewBox="0 0 48 48">
+          <rect x="22.5" y="7" width="3" height="35" rx="1" fill="#064424"/>
+          <path d="M16 42.5h16" stroke="#064424" stroke-width="2.2" stroke-linecap="round"/>
+          <path d="M26 9h12l4.5 4.5L38 18H26z" fill="#0B6E3A" stroke="#064424" stroke-width="1.6" stroke-linejoin="round"/>
+          <path d="M22 20H10l-4.5 4.5L10 29h12z" fill="#D4A23C" stroke="#064424" stroke-width="1.6" stroke-linejoin="round"/>
+          <path d="M26 31h9l3.5 3.5L35 38h-9z" fill="#A8322A" stroke="#064424" stroke-width="1.6" stroke-linejoin="round"/>
+          <path d="M29 13.5h6M11.5 24.5h7" stroke="#fff" stroke-width="1.6" stroke-linecap="round" opacity=".85"/>
+        </symbol>
+        <!-- Los públicos de la yincana -->
+        <symbol id="ic-familia" viewBox="0 0 48 48">
+          <circle cx="14" cy="13" r="5" fill="#0B6E3A"/>
+          <path d="M6 40V28a8 8 0 0 1 16 0v12z" fill="#0B6E3A"/>
+          <circle cx="34" cy="13" r="5" fill="#D4A23C"/>
+          <path d="M26 40V28a8 8 0 0 1 16 0v12z" fill="#D4A23C"/>
+          <circle cx="24" cy="24" r="4.2" fill="#A8322A" stroke="#fff" stroke-width="1.8"/>
+          <path d="M17.5 41.5v-6.5a6.5 6.5 0 0 1 13 0v6.5z" fill="#A8322A" stroke="#fff" stroke-width="1.8" stroke-linejoin="round"/>
+        </symbol>
+        <symbol id="ic-mochila" viewBox="0 0 48 48">
+          <path d="M18 11V9a6 6 0 0 1 12 0v2" fill="none" stroke="#064424" stroke-width="2.2" stroke-linecap="round"/>
+          <path d="M14 11h20a6 6 0 0 1 6 6v21a4 4 0 0 1-4 4H12a4 4 0 0 1-4-4V17a6 6 0 0 1 6-6z" fill="#D4A23C" stroke="#064424" stroke-width="2" stroke-linejoin="round"/>
+          <path d="M8 21h32" stroke="#064424" stroke-width="2"/>
+          <rect x="15" y="27" width="18" height="11" rx="2.5" fill="#FFF6DA" stroke="#064424" stroke-width="1.8"/>
+          <path d="M15 31.5h18" stroke="#064424" stroke-width="1.6"/>
+          <rect x="21.5" y="18.5" width="5" height="5" rx="1" fill="#0B6E3A" stroke="#064424" stroke-width="1.4"/>
+        </symbol>
+        <symbol id="ic-maleta" viewBox="0 0 48 48">
+          <path d="M18 13V9.5A2.5 2.5 0 0 1 20.5 7h7A2.5 2.5 0 0 1 30 9.5V13" fill="none" stroke="#064424" stroke-width="2.2"/>
+          <rect x="9" y="13" width="30" height="26" rx="4" fill="#A8322A" stroke="#064424" stroke-width="2"/>
+          <path d="M17 13v26M31 13v26" stroke="#064424" stroke-width="2"/>
+          <rect x="19.5" y="20" width="9" height="9" rx="4.5" fill="#FFF6DA" stroke="#064424" stroke-width="1.6"/>
+          <path d="M22 24.5l1.8 1.8 3-3.4" fill="none" stroke="#0B6E3A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="15" cy="41.5" r="2" fill="#064424"/><circle cx="33" cy="41.5" r="2" fill="#064424"/>
+        </symbol>
+      </defs>
+    </svg>
+    <!-- Barra fija: marcas, puntos de cada parte y pantalla completa -->
+    <header class="barra">
+      <div class="barra-marcas">
+        <img class="barra-logo" data-logo alt="" />
+        <span class="barra-por" aria-hidden="true">×</span>
+        <span class="marca-vc">Vive <em>Las Cabezas</em></span>
+      </div>
+      <nav class="puntos" aria-label="Partes de la presentación"></nav>
+      <div class="barra-acciones">
+        <button class="boton boton-primario boton-peq" id="pantalla-completa" type="button">Pantalla completa</button>
+      </div>
+    </header>
+
+    <main>
+      <!-- 1 · Portada -->
+      <section class="parte portada" id="portada" data-titulo="Portada">
+        <div class="portada-texto">
+          <p class="antetitulo aparece">Propuesta para el <span data-institucion>Ayuntamiento de Las Cabezas de San Juan</span></p>
+          <h1 class="aparece">Una app para que Las Cabezas <em>se cuente a sí misma.</em></h1>
+          <p class="entradilla aparece">
+            Su agenda, sus campanilleros, la memoria de sus calles y de sus vecinos, una yincana que empieza en el balcón de Riego
+            y su comercio, en el móvil de cada cabeceño y de quien nos visita.
+          </p>
+          <ul class="ejes-mini aparece">
+            <li><span class="ic ic-verde" aria-hidden="true"><svg><use href="#ic-comunidad"/></svg></span>Comunidad y memoria</li>
+            <li><span class="ic ic-oro" aria-hidden="true"><svg><use href="#ic-turismo"/></svg></span>Turismo</li>
+            <li><span class="ic ic-rojo" aria-hidden="true"><svg><use href="#ic-comercio"/></svg></span>Comercio local</li>
+          </ul>
+          <div class="portada-marcas aparece">
+            <img data-logo alt="" />
+            <span><b data-institucion>Ayuntamiento de Las Cabezas de San Juan</b><small>con Vive Las Cabezas</small></span>
+          </div>
+        </div>
+        <div class="abanico" data-inclinar aria-label="Tres pantallas de la app">
+          <div class="movil movil-lado movil-izq"><div class="movil-pantalla"><img src="./capturas/agenda.jpg" alt="La agenda de Las Cabezas" /></div></div>
+          <div class="movil movil-centro"><div class="movil-pantalla"><img src="./capturas/inicio.jpg" alt="Inicio de la app" /></div></div>
+          <div class="movil movil-lado movil-der"><div class="movil-pantalla"><img src="./capturas/lugar.jpg" alt="El balcón de Riego, antes y hoy" /></div></div>
+          <p class="pista">Así será la app</p>
+        </div>
+      </section>
+
+      <!-- 2 · Hoy -->
+      <section class="parte problema" id="hoy" data-titulo="Hoy">
+        <div class="ancho">
+          <p class="antetitulo aparece">Hoy</p>
+          <h2 class="aparece">Lo que pasa en Las Cabezas <em>se cuenta a trozos.</em></h2>
+          <div class="notas">
+            <div class="nota nota-1 aparece"><span class="nota-icono" aria-hidden="true"><svg><use href="#ic-cartel"/></svg></span><b>Carteles</b> en escaparates, farolas y la puerta del bar.</div>
+            <div class="nota nota-2 aparece"><span class="nota-icono" aria-hidden="true"><svg><use href="#ic-mensajes"/></svg></span><b>Grupos de WhatsApp</b> que solo ven los que ya están dentro.</div>
+            <div class="nota nota-3 aparece"><span class="nota-icono" aria-hidden="true"><svg><use href="#ic-paginas"/></svg></span><b>Cada hermandad, coro y peña</b> con su página y su red social.</div>
+            <div class="nota nota-4 aparece"><span class="nota-icono" aria-hidden="true"><svg><use href="#ic-fotos"/></svg></span><b>Las fotos antiguas</b> se quedan en cajones y álbumes de cada casa.</div>
+            <div class="nota nota-5 aparece"><span class="nota-icono" aria-hidden="true"><svg><use href="#ic-casete"/></svg></span><b>Los villancicos de cada coro</b> y los recuerdos de los mayores se pierden si no se graban.</div>
+            <div class="nota nota-6 aparece"><span class="nota-icono" aria-hidden="true"><svg><use href="#ic-cruce"/></svg></span><b>Quien viene por Riego</b> no sabe qué más ver ni por dónde empezar.</div>
+          </div>
+          <p class="solucion aparece">
+            <span class="solucion-marca">Vive <em>Las Cabezas</em></span>
+            lo junta todo en un sitio, <b>revisado</b> antes de publicarse y <b>gratis</b> para vecinos y asociaciones.
+          </p>
+        </div>
+      </section>
+
+      <!-- 3 · Lo que buscamos -->
+      <section class="parte objetivos" id="objetivos" data-titulo="Lo que buscamos">
+        <div class="ancho">
+          <p class="antetitulo aparece">Lo que buscamos</p>
+          <h2 class="aparece">Tres cosas <em>para el pueblo.</em></h2>
+          <div class="ejes">
+            <article class="eje aparece">
+              <span class="ic eje-icono ic-verde" aria-hidden="true"><svg><use href="#ic-comunidad"/></svg></span>
+              <h3>Comunidad y etnografía local</h3>
+              <p>Que el pueblo se entere de lo que hace el pueblo y que su memoria no se pierda: la agenda, los coros, las fotos de antes y los testimonios de los vecinos.</p>
+            </article>
+            <article class="eje aparece">
+              <span class="ic eje-icono ic-oro" aria-hidden="true"><svg><use href="#ic-turismo"/></svg></span>
+              <h3>Turismo</h3>
+              <p>Que quien viene descubra Las Cabezas jugando: una yincana del balcón de Riego a la plaza de los Campanilleros para familias, grupos y colegios.</p>
+            </article>
+            <article class="eje aparece">
+              <span class="ic eje-icono ic-rojo" aria-hidden="true"><svg><use href="#ic-comercio"/></svg></span>
+              <h3>Comercio local</h3>
+              <p>Que las tiendas del pueblo tengan su escaparate en el móvil de todos, con sus ofertas y las campañas del comercio.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4 · 1820: el Pronunciamiento de Riego -->
+      <section class="parte riego" id="riego" data-titulo="1820">
+        <div class="ancho rejilla-texto-moviles">
+          <div>
+            <p class="antetitulo aparece">1 de enero de 1820</p>
+            <h2 class="aparece">Aquí empezó <em>el Trienio Liberal.</em></h2>
+            <p class="entradilla aparece">
+              Aquel día de Año Nuevo, el teniente coronel Rafael del Riego formó al 2.º Batallón de Asturias en la plaza
+              y, desde un balcón frente al Ayuntamiento, proclamó la Constitución de 1812. Las Cabezas entró en la historia de España:
+              la app lo cuenta donde pasó.
+            </p>
+            <ol class="cronologia aparece">
+              <li><b>1820</b><span>Riego proclama la Constitución en la Plaza de la Constitución. En marzo, el rey la jura.</span></li>
+              <li><b>1822</b><span>Las Cortes dan a Las Cabezas el título de Ciudad.</span></li>
+              <li><b>1916</b><span>Una placa de mármol señala el balcón.</span></li>
+              <li><b>1988</b><span>Busto de Juan Herrera y hermanamiento con Tineo, la tierra de Riego.</span></li>
+              <li><b>2023</b><span>Escultura de Luis Rodríguez por el Bicentenario.</span></li>
+            </ol>
+            <ul class="lista lista-corta aparece">
+              <li><b>Placa con QR en el balcón</b> y en los dos monumentos.</li>
+              <li><b>El 1 de enero y la recreación histórica</b>, en la agenda.</li>
+              <li><b>Las Actas Capitulares de 1820</b> del archivo municipal, contadas para todos.</li>
+            </ul>
+          </div>
+          <div class="pareja aparece">
+            <div class="movil"><div class="movil-pantalla"><img src="./capturas/lugar.jpg" alt="El balcón de Riego en la app" loading="lazy" /></div></div>
+            <div class="movil movil-bajo"><div class="movil-pantalla"><img src="./capturas/testimonio.jpg" alt="El recuerdo de un vecino: aquí empezó todo" loading="lazy" /></div></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5 · Comunidad: la agenda -->
+      <section class="parte comunidad" id="comunidad" data-titulo="Agenda">
+        <div class="ancho rejilla-texto-moviles">
+          <div>
+            <p class="antetitulo aparece">Comunidad · Agenda cultural</p>
+            <h2 class="aparece">Todo lo que se organiza, <em>en un solo calendario.</em></h2>
+            <p class="entradilla aparece">
+              El Ayuntamiento, las hermandades, los coros, las asociaciones de vecinos y los clubes publican sus actos en el mismo sitio:
+              en el centro, en Sacramento, en San Leandro. Por ejemplo, una Navidad cabeceña, con <b><span data-navidad-actos>15</span> actos</b>
+              del <span data-navidad-desde>5 de diciembre</span> al <span data-navidad-hasta>6 de enero</span>,
+              cada uno con su ficha, su sitio en el mapa y un botón para guardarlo en el calendario del móvil.
+            </p>
+            <ol class="destacados aparece" data-navidad-lista></ol>
+          </div>
+          <div class="pareja aparece">
+            <div class="movil"><div class="movil-pantalla"><img src="./capturas/agenda.jpg" alt="La agenda de Navidad" loading="lazy" /></div></div>
+            <div class="movil movil-bajo"><div class="movil-pantalla"><img src="./capturas/inicio.jpg" alt="Inicio: esta semana en Las Cabezas" loading="lazy" /></div></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6 · Campanilleros -->
+      <section class="parte campanilleros" id="campanilleros" data-titulo="Campanilleros">
+        <div class="ancho rejilla-moviles-texto">
+          <div class="pareja aparece">
+            <div class="movil"><div class="movil-pantalla"><img src="./capturas/evento.jpg" alt="Ficha de la Muestra Local de Coros Campanilleros" loading="lazy" /></div></div>
+            <div class="movil movil-bajo"><div class="movil-pantalla"><img src="./capturas/parada.jpg" alt="La parada de la Plaza de los Campanilleros en la yincana" loading="lazy" /></div></div>
+          </div>
+          <div>
+            <p class="antetitulo aparece">Tierra de campanilleros</p>
+            <h2 class="aparece">La Navidad <em>que se canta.</em></h2>
+            <p class="entradilla aparece">
+              Coros de hermandades, de barrio y de toda la vida; una Muestra Local que va camino de las cuarenta ediciones;
+              y, desde diciembre de 2025, una plaza con su monumento, estrenada por más de 300 cantores.
+            </p>
+            <ul class="coros aparece" aria-label="Algunos coros del pueblo">
+              <li>Los Canasteros</li><li>Esperanza Cabeceña</li><li>Ntro. Padre Jesús Nazareno</li><li>Ntra. Sra. de la Soledad</li>
+              <li>Jesús Cautivo</li><li>Vera Cruz</li><li>La Borriquita</li><li>Estrella de Oriente</li><li>San Isidro</li><li>El Rocío</li>
+              <li>Ntra. Sra. de la Marisma</li><li>Taller San Roque</li>
+            </ul>
+            <ul class="lista aparece">
+              <li><b>Dónde canta cada coro</b>: la Muestra, las zambombás y las salidas por las calles, en la agenda y en el mapa.</li>
+              <li><b>Sus villancicos, grabados.</b> Cada coro guarda su voz en Memoria viva: Los Canasteros, solos, tienen más de cuarenta propios.</li>
+              <li><b>La plaza de los Campanilleros</b>, con su placa y su parada en la yincana.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7 · Memoria viva -->
+      <section class="parte memoria" id="memoria" data-titulo="Memoria viva">
+        <div class="ancho rejilla-moviles-texto">
+          <div class="trio aparece">
+            <div class="movil"><div class="movil-pantalla"><img src="./capturas/memoria.jpg" alt="Memoria viva" loading="lazy" /></div></div>
+            <div class="movil movil-alto">
+              <div class="movil-pantalla antes-hoy" data-antes-hoy>
+                <img src="./capturas/lugar-hoy.jpg" alt="El balcón de Riego hoy y cómo era: se desliza para comparar" loading="lazy" />
+                <img class="antes-hoy-antes" src="./capturas/lugar-antes.jpg" alt="" loading="lazy" />
+                <span class="antes-hoy-linea" aria-hidden="true"><span></span></span>
+                <input class="antes-hoy-zona" type="range" min="0" max="100" value="52" aria-label="Desliza para comparar cómo era y cómo es hoy" />
+              </div>
+              <p class="pista-toque"><span aria-hidden="true"></span>Desliza para comparar</p>
+            </div>
+            <div class="movil"><div class="movil-pantalla"><img src="./capturas/testimonio.jpg" alt="Un testimonio" loading="lazy" /></div></div>
+          </div>
+          <div>
+            <p class="antetitulo aparece">Etnografía local</p>
+            <h2 class="aparece">Memoria viva: <em>el pueblo de antes, en el sitio de hoy.</em></h2>
+            <ul class="lista aparece">
+              <li><b>Antes y hoy.</b> La foto antigua encima de la actual, en el mismo sitio: se desliza el dedo y se ve cómo era.</li>
+              <li><b>Testimonios.</b> Los mayores cuentan la madrugada del Nazareno, los hornos de los maestros de pala, el trabajo en la marisma.</li>
+              <li><b>Lo recopilamos nosotros.</b> Fotos de familias, hermandades, coros y del archivo municipal, digitalizadas y con su permiso.</li>
+              <li><b>Los vecinos suman.</b> Cualquiera puede enviar un recuerdo o una foto; se revisa antes de publicarse.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- 8 · Placas con QR -->
+      <section class="parte placas" id="placas" data-titulo="Placas QR">
+        <div class="ancho placas-rejilla">
+          <div class="pared aparece" aria-label="Así sería una placa en una fachada">
+            <div class="placa" data-inclinar>
+              <p class="placa-ante">Lugar con historia · 1820</p>
+              <p class="placa-titulo">El balcón de Riego</p>
+              <div class="placa-qr" id="qr-placa" role="img" aria-label="Código QR de la placa"></div>
+              <p class="placa-pie">Escanéame y mira cómo era este sitio</p>
+              <p class="placa-marcas"><img data-logo alt="" /><span>Vive <em>Las Cabezas</em></span></p>
+            </div>
+          </div>
+          <div>
+            <p class="antetitulo aparece">En la calle</p>
+            <h2 class="aparece">Las calles <em>cuentan su historia.</em></h2>
+            <p class="entradilla aparece">
+              Placas con un código QR en fachadas, plazas y comercios. Se escanean con la cámara, sin instalar nada,
+              y abren la memoria de ese sitio: la foto de antes, los testimonios y la voz de quien lo vivió.
+            </p>
+            <ul class="lista aparece">
+              <li>Una primera tanda de <b>10 placas</b>: el balcón de Riego, sus dos monumentos, San Juan Bautista, San Roque, la Casa Valcárcel, la plaza de los Campanilleros…</li>
+              <li>Quien las va encontrando completa su <b>pasaporte</b> del pueblo.</li>
+              <li>Cada placa sabe cuántas veces se escanea, <b>sin datos de nadie</b>.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- 9 · Turismo: la yincana -->
+      <section class="parte turismo" id="turismo" data-titulo="Turismo">
+        <div class="ancho rejilla-texto-moviles">
+          <div>
+            <p class="antetitulo aparece">Turismo · Yincana</p>
+            <h2 class="aparece">Descubrir Las Cabezas <em>jugando.</em></h2>
+            <p class="entradilla aparece">
+              Cinco paradas, del balcón de Riego a la plaza de los Mártires, pasando por los campanilleros.
+              En cada una se escucha a un vecino y se responde una pregunta; si se acierta, llega la pista de la siguiente.
+            </p>
+            <div class="publicos aparece">
+              <article><span class="ic ic-verde" aria-hidden="true"><svg><use href="#ic-familia"/></svg></span><div><b>Familias y grupos de amigos</b><p>Cada acierto a la primera suma puntos. Al final, retan a otro grupo a superarlos.</p></div></article>
+              <article><span class="ic ic-oro" aria-hidden="true"><svg><use href="#ic-mochila"/></svg></span><div><b>Colegios de Las Cabezas y del Bajo Guadalquivir</b><p>La Constitución de 1812 contada en la misma plaza donde se proclamó, con preguntas a la medida de cada curso.</p></div></article>
+              <article><span class="ic ic-rojo" aria-hidden="true"><svg><use href="#ic-maleta"/></svg></span><div><b>Visitantes</b><p>A unos 50 km de Sevilla por la A-4: un plan gratis y sin registro para quien viene por Riego, la Semana Santa o La Yerbabuena.</p></div></article>
+            </div>
+          </div>
+          <div class="trio trio-estrecho aparece">
+            <div class="movil"><div class="movil-pantalla"><img src="./capturas/yincana.jpg" alt="El recorrido de la yincana" loading="lazy" /></div></div>
+            <div class="movil movil-alto">
+              <div class="movil-pantalla parada-viva" data-parada>
+                <img src="./capturas/parada-pregunta.jpg" alt="Una parada de la yincana con su pregunta" loading="lazy" />
+                <button type="button" class="parada-opcion" aria-label="A · La zambomba del abuelo"></button>
+                <button type="button" class="parada-opcion" aria-label="B · La pandereta de su madre"></button>
+                <button type="button" class="parada-opcion" aria-label="C · El bastón de cascabeles"></button>
+              </div>
+              <p class="pista-toque"><span aria-hidden="true"></span><b data-parada-pista>Prueba: toca una respuesta</b></p>
+            </div>
+            <div class="movil"><div class="movil-pantalla"><img src="./capturas/fin.jpg" alt="Los puntos del equipo al terminar" loading="lazy" /></div></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 10 · Comercio local -->
+      <section class="parte comercio" id="comercio" data-titulo="Comercio">
+        <div class="ancho rejilla-moviles-texto">
+          <div class="trio aparece">
+            <div class="movil"><div class="movil-pantalla"><img src="./capturas/comercios.jpg" alt="Guía de comercios" loading="lazy" /></div></div>
+            <div class="movil movil-alto"><div class="movil-pantalla"><img src="./capturas/comercio.jpg" alt="Ficha de un comercio" loading="lazy" /></div></div>
+            <div class="movil"><div class="movil-pantalla"><img src="./capturas/campana.jpg" alt="La campaña de Navidad del comercio" loading="lazy" /></div></div>
+          </div>
+          <div>
+            <p class="antetitulo aparece">Comercio local</p>
+            <h2 class="aparece">El escaparate del pueblo, <em>en el móvil.</em></h2>
+            <ul class="lista aparece">
+              <li><b>Guía de comercios</b> con mapa, teléfono, horario y cómo llegar: del pan de los maestros de pala al arroz de la marisma. La ficha básica, gratis.</li>
+              <li><b>Ofertas y campañas</b> como «Esta Navidad, compra en Las Cabezas» o las rebajas, junto a los comerciantes.</li>
+              <li><b>Quien quiera, se anuncia</b>: más visibilidad para su tienda, siempre marcada como publicidad y limitada.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- 11 · El panel -->
+      <section class="parte panel" id="panel" data-titulo="El panel">
+        <div class="ancho panel-rejilla">
+          <div class="panel-texto">
+            <p class="antetitulo aparece">Detrás de la app</p>
+            <h2 class="aparece">Nada se publica <em>sin revisarse.</em></h2>
+            <p class="entradilla aparece">
+              Las hermandades, los coros y las asociaciones envían sus actos, los comercios llevan su ficha y los vecinos mandan sus recuerdos desde un panel sencillo.
+              Cada cosa se revisa antes de salir: la app es de fiar, neutral y sin propaganda.
+            </p>
+            <div class="panel-pestanas aparece" role="tablist" aria-label="Pantallas del panel">
+              <button type="button" role="tab" aria-selected="true" data-pantalla="0"><b>Lo que espera revisión</b><small>El Ayuntamiento lo aprueba o lo devuelve</small></button>
+              <button type="button" role="tab" aria-selected="false" data-pantalla="1"><b>Una asociación publica sus actos</b><small>Y ve si ya están en la agenda</small></button>
+              <button type="button" role="tab" aria-selected="false" data-pantalla="2"><b>La memoria del pueblo</b><small>Testimonios, fotos, lugares y placas</small></button>
+              <button type="button" role="tab" aria-selected="false" data-pantalla="3"><b>Un comercio lleva su ficha</b><small>Sus ofertas, sus visitas y su plan</small></button>
+            </div>
+          </div>
+          <div class="portatil aparece">
+            <button type="button" class="portatil-pantalla" data-ampliar aria-label="Ver la pantalla del panel en grande">
+              <img class="activa" src="./capturas/panel.jpg" alt="El panel: lo que espera revisión" />
+              <img src="./capturas/panel-asociacion.jpg" alt="El panel de una asociación con sus eventos" loading="lazy" />
+              <img src="./capturas/panel-historias.jpg" alt="El panel: las historias de la memoria del pueblo" loading="lazy" />
+              <img src="./capturas/panel-comercio.jpg" alt="El panel de un comercio" loading="lazy" />
+              <span class="portatil-lupa" aria-hidden="true">Ver en grande</span>
+            </button>
+            <div class="portatil-base"></div>
+          </div>
+        </div>
+      </section>
+      <dialog class="ampliada" aria-label="Pantalla del panel en grande"><img alt="" /><button type="button" class="ampliada-cerrar" aria-label="Cerrar">×</button></dialog>
+
+      <!-- 12 · El plan -->
+      <section class="parte hecho" id="plan" data-titulo="El plan">
+        <div class="ancho">
+          <p class="antetitulo aparece">El plan</p>
+          <h2 class="aparece">La podemos construir <em>en menos de un mes.</em></h2>
+          <ol class="fases">
+            <li class="aparece"><span class="fase-check">1</span><b>Primer mes</b><small>La app para Android, iPhone y navegador, y el panel de gestión. Alta de hermandades, coros, asociaciones y comercios.</small></li>
+            <li class="aparece"><span class="fase-check">2</span><b>Meses 2 y 3</b><small>Recogida de fotos antiguas, grabación de testimonios y de los villancicos de los coros. Yincana y primeras 10 placas en la calle.</small></li>
+            <li class="aparece"><span class="fase-check">3</span><b>El resto del año</b><small>Mantenimiento, nuevos recuerdos, campañas del comercio, salidas con los colegios y la Navidad de los campanilleros.</small></li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- 13 · La propuesta -->
+      <section class="parte propuesta" id="propuesta" data-titulo="La propuesta">
+        <div class="ancho">
+          <p class="antetitulo aparece">La propuesta</p>
+          <h2 class="aparece">Un primer año <em>de la mano del Ayuntamiento.</em></h2>
+          <p class="entradilla aparece">
+            El primer año incluye construir la app, recopilar el material y mantenerla todo el año.
+          </p>
+          <div class="propuesta-rejilla">
+            <div>
+            <div class="pasos aparece">
+              <article class="paso"><span class="paso-numero">1</span><div><h3>La app del pueblo</h3><p>La app, sus contenidos y su mantenimiento, con el escudo del Ayuntamiento.</p></div></article>
+              <article class="paso"><span class="paso-numero">2</span><div><h3>Su agenda, dentro</h3><p>Los actos municipales, la cultura y el deporte, junto a los de hermandades, coros y asociaciones.</p></div></article>
+              <article class="paso"><span class="paso-numero">3</span><div><h3>Placas con historia</h3><p>Permiso y ayuda para colocar las placas y acceso al archivo municipal.</p></div></article>
+              <article class="paso"><span class="paso-numero">4</span><div><h3>Darla a conocer</h3><p>En la web municipal, las redes, los colegios y los actos del pueblo.</p></div></article>
+            </div>
+            <div class="despues aparece">
+              <p class="despues-titulo">Y después del primer año, dos caminos</p>
+              <div class="caminos">
+                <article><span class="ic ic-verde" aria-hidden="true"><svg><use href="#ic-contrato"/></svg></span><div><b>Ampliar el contrato año a año</b><p>A cambio del mantenimiento mensual: unos 1.890 € al año más IVA, según este presupuesto.</p></div></article>
+                <article><span class="ic ic-rojo" aria-hidden="true"><svg><use href="#ic-comercio"/></svg></span><div><b>Que la sostenga el comercio</b><p>Los comercios que se anuncian cubren el mantenimiento y el Ayuntamiento se ahorra ese coste.</p></div></article>
+              </div>
+            </div>
+            </div>
+            <aside class="desglose aparece" aria-label="Precio del primer año">
+              <p class="desglose-titulo">El primer año</p>
+              <p class="desglose-total"><span>Total, IVA incluido</span><b>13.637,00 €</b></p>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <!-- 14 · Cierre -->
+      <section class="parte cierre" id="cierre" data-titulo="Cierre">
+        <div class="cierre-dentro">
+          <div class="cierre-marcas aparece">
+            <img data-logo alt="" />
+            <span class="cierre-x" aria-hidden="true">×</span>
+            <span class="marca-vc marca-vc-grande">Vive <em>Las Cabezas</em></span>
+          </div>
+          <h2 class="aparece">Las Cabezas tiene mucho que contar.<br /><em>Hagamos que lo cuente todo el pueblo.</em></h2>
+          <ul class="ejes-mini ejes-cierre aparece">
+            <li><span class="ic ic-verde" aria-hidden="true"><svg><use href="#ic-comunidad"/></svg></span>Comunidad y memoria</li>
+            <li><span class="ic ic-oro" aria-hidden="true"><svg><use href="#ic-turismo"/></svg></span>Turismo</li>
+            <li><span class="ic ic-rojo" aria-hidden="true"><svg><use href="#ic-comercio"/></svg></span>Comercio local</li>
+          </ul>
+          <div class="firma aparece"><p class="firma-nombres">Pilar Neto <span aria-hidden="true">·</span> Marcos Sánchez</p></div>
+        </div>
+      </section>
+    </main>
+
+    <script type="module" src="./main.ts"></script>
+  </body>
+</html>
