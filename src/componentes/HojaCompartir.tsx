@@ -38,7 +38,7 @@ export function HojaCompartir({ alCerrar }: { alCerrar: () => void }) {
         <p className="suave">Escanea este código con la cámara. No hace falta registrarse ni descargar nada.</p>
         <svg className="qr" viewBox={`-2 -2 ${modulos.n + 4} ${modulos.n + 4}`} role="img" aria-label="Código QR de la app">
           <rect x="-2" y="-2" width={modulos.n + 4} height={modulos.n + 4} fill="#fff" />
-          <path d={modulos.d} fill="#17211D" />
+          <path d={modulos.d} fill="#231B1E" />
         </svg>
         <button className="boton boton-primario boton-ancho" onClick={() => compartir('Vive Las Cabezas', 'Qué hacer en Las Cabezas de San Juan', '/')}>
           <Icono n="compartir" tam={18} /> Compartir enlace

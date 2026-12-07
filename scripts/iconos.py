@@ -4,8 +4,8 @@ import sys
 
 from PIL import Image, ImageDraw
 
-# Verde de la bandera de Las Cabezas, blanco y celeste de su bandera.
-VERDE, CAL, ORO = (11, 110, 58), (250, 248, 243), (110, 186, 230)
+# Granate del Ayuntamiento de Las Cabezas, blanco y oro de su escudo.
+VERDE, CAL, ORO = (179, 74, 91), (250, 248, 243), (212, 162, 60)
 
 
 def icono(lado, escala=1.0, redondeo=0.22):

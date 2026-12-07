@@ -2,7 +2,7 @@ import { useId, type ReactNode } from 'react'
 import type { TipoEscena } from '../datos/tipos'
 
 /** Ilustraciones de sustitución, con el estilo del diseño, hasta tener fotos reales. */
-const C = { cielo: '#DCEEF8', suelo: '#BEDCC6', fachada: '#FFFFFF', sombra: '#E5EFE8', oscuro: '#0C3A22', madera: '#0B6E3A', tejado: '#D4A23C', piedra: '#6F7F78', rojo: '#A8322A', rojoOscuro: '#7E241E', agua: '#8EC6E6' }
+const C = { cielo: '#DCEEF8', suelo: '#BEDCC6', fachada: '#FFFFFF', sombra: '#EEE8EA', oscuro: '#3D1A22', madera: '#B34A5B', tejado: '#D4A23C', piedra: '#6F7F78', rojo: '#A8322A', rojoOscuro: '#7E241E', agua: '#8EC6E6' }
 
 function Personas({ xs, y = 128 }: { xs: number[]; y?: number }) {
   return (
